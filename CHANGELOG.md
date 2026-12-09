@@ -1,3 +1,19 @@
+## 0.2.0 (2026-12-09)
+
+### Features
+
+-  rename Idtyp.typ_id to typId, breaking wire format change (FKPOC-1601) ([8a534](https://github.com/Forsakringskassan/rimfrost-service-oul-management-regler-openapi/commit/8a5348a629db33e) LisaWedin_Ductus)  
+
+### Bug Fixes
+
+-  åtgärda review-kommentarer (FKPOC-1601) ([a08a4](https://github.com/Forsakringskassan/rimfrost-service-oul-management-regler-openapi/commit/a08a409927faff6) LisaWedin_Ductus)  
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to 1c8b290 ([76213](https://github.com/Forsakringskassan/rimfrost-service-oul-management-regler-openapi/commit/7621358437335fc) renovate[bot])  
+### Other changes
+
+
 ## 0.1.2 (2026-11-23)
 
 ### Bug Fixes
